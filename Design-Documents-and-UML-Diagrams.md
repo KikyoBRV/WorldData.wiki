@@ -1,2 +1,2 @@
 ## UML Class Diagram
-![](Picture_Used/WorldData_UML_Class_Diagram.png)
+![WorldData_UML_Class_Diagram](https://github.com/KikyoBRV/WorldData/assets/115054272/919228e6-97fa-4ba1-bbfd-7ea6442288ed)
