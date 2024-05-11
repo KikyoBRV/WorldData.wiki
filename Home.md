@@ -7,5 +7,6 @@ WorldData is a Python-based app with a GUI interface. This app provides general 
 * [Development Plan](https://github.com/KikyoBRV/WorldData/wiki/Development-Plan)
 * [Design Documents and UML Diagrams](https://github.com/KikyoBRV/WorldData/wiki/Design-Documents-and-UML-Diagrams)
 * [How to Install](https://github.com/KikyoBRV/WorldData/wiki/How-to-Install)
+* [GUI Interface](https://github.com/KikyoBRV/WorldData/wiki/GUI-Interface)
 
 
