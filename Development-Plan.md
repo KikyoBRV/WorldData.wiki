@@ -4,6 +4,7 @@ Project Deadlines
 * May 11: Final submission (100% complete)
 
 | Week                   | Major Work                      |Milestone                                                   |
+|----------------------  | --------------------------------|------------------------------------------------------------| 
 | 1 (9 - 15 March 2024)  | Data Source Proposal            |Got the dataset that suits for the project.|
 | 2 (16 - 22 March 2024) | Project Proposal                |Project proposal that meets the requirements of the course.|  
 | 3 (23 - 29 March 2024) | Project Proposal & Graph Problem|Improve the proposal and find a graph problem that suits the project.|     
