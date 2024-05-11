@@ -1,4 +1,4 @@
-# Development Plan of WorldData
+## Development Plan of WorldData
 Project Deadlines
 * May 4: Working/runnable GUI with minimal functionality
 * May 11: Final submission (100% complete)
